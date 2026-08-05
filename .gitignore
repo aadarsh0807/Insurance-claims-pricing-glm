@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+freMTPL2freq.csv
+freMTPL2sev.csv
+policies_clean.csv
+data/real/
+
