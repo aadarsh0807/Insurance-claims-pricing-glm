@@ -58,9 +58,9 @@ No model is perfect, and it's worth being upfront about where this one has limit
 ## Repository contents
 
 ```
-lecture4_frequency_glm.ipynb   # full analysis: cleaning, both GLMs, evaluation, pure premium, Gini/Lorenz
-data/claims_clean.csv          # cleaned severity data (small enough to version)
-.gitignore                     # excludes large raw data files
+Insurance_claims_pricing_glm.ipynb   # full analysis: cleaning, both GLMs, evaluation, pure premium, Gini/Lorenz
+data/claims_clean.csv                # cleaned severity data (small enough to version)
+.gitignore                           # excludes large raw data files
 ```
 
 The raw datasets and the larger cleaned policy file aren't included in this repo — they're too large for version control. Download them from the Kaggle links above to reproduce the full pipeline.
